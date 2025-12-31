@@ -1,0 +1,19 @@
+{
+  "name": "mapas_fluvial",
+  "version": "1.0.0",
+  "description": "Segment extraction for river route",
+  "main": "index.js",
+  "scripts": {
+    "test": "ts-node test/getSegmentToPoi.test.ts",
+    "example": "ts-node examples/usage.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
